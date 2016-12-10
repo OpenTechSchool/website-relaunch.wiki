@@ -12,7 +12,7 @@ If you don't have it, please check the [official documentation](https://www.ruby
 * [clone](https://help.github.com/articles/cloning-a-repository/) or [fork](https://help.github.com/articles/fork-a-repo/)  <br/>
 (if you don't know how to work with github, we suggest you to take a look at [our github material](http://opentechschool.github.io/social-coding/) before start)
 * enter into project folder `cd website-relaunch`
-* `bundle install`
+* `bundle install` (if you don't have bundler on your computer, please install it before run this command)
 * build and run the website with `jekyll serve`
 * open a browser and go to `http://localhost:4000/`
 
