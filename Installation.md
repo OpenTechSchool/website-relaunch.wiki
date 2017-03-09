@@ -1,12 +1,20 @@
-Install OpenTechSchool website is easy but is possible you run into installation's issues. <br/>
-Here you should be able to find helpful information on how to fix those issues if any is found.
+OpenTechSchhol website is build with the help of [Jekill](https://jekyllrb.com/) which has some requirements to make it run.
+If you have GNU/Linux, Unix, or macOS the installation and you met all the requirements listed to the next point, install the OTS website should be straight-forward.
+If you have Windows then you will have to do some twist. Please follow the [official Jekill documentation](https://jekyllrb.com/docs/windows/).
 
-If you encounter any that isn't documented here yet, would be awesome if you can share your solution with us.
+If you encounter any issues that isn't documented here, feel free to submit a PR and share your solution with us.
 
 ## Requirements
-to install and run the website you need to have **Ruby** installed on your machine.
+To run the website you need to have **Ruby** installed on your machine.
 If you don't have it, please check the [official documentation](https://www.ruby-lang.org/en/documentation/installation/)
- 
+
+Then you need to install:
+* [RubyGems](https://rubygems.org/pages/download)
+* [GCC](https://gcc.gnu.org/install/) and [Make](https://www.gnu.org/software/make/) (in case your system doesn’t have them installed, which you can check by running gcc -v and make -v in your system’s command line interface)
+* Install ruby version manager: [rvm](https://rvm.io/),  [rvbem](http://rbenv.org/)
+* Install [bundle](https://bundler.io/) `gem install bundler`
+
+[Official Jekyll documentation](https://jekyllrb.com/docs/installation/)
 
 ## Steps to install: 
 * [clone](https://help.github.com/articles/cloning-a-repository/) or [fork](https://help.github.com/articles/fork-a-repo/)  <br/>
@@ -52,4 +60,4 @@ you will need to install that version of Ruby. To do so you need some kind of ve
 A common one is [rvm](https://rvm.io/) otherwise another popular one is [rbenv](https://github.com/rbenv/rbenv)
 To install Ruby to last stable version with rvm just run `rvm get stable`.
 
-
+Still having trouble? Ask us in [gitter](https://gitter.im/OpenTechSchool/www.opentechschool.org)
