@@ -11,7 +11,7 @@ If you don't have it, please check the [official documentation](https://www.ruby
 Then you need to install:
 * [RubyGems](https://rubygems.org/pages/download)
 * [GCC](https://gcc.gnu.org/install/) and [Make](https://www.gnu.org/software/make/) (in case your system doesn’t have them installed, which you can check by running gcc -v and make -v in your system’s command line interface)
-* Install ruby version manager: [rvm](https://rvm.io/),  [rvbem](http://rbenv.org/)
+* Install ruby version manager: [rvm](https://rvm.io/),  [rbenv](http://rbenv.org/)
 * Install [bundle](https://bundler.io/) `gem install bundler`
 
 [Official Jekyll documentation](https://jekyllrb.com/docs/installation/)
