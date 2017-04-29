@@ -5,7 +5,7 @@ Please, review our [code of condaction](http://www.opentechschool.org/code-of-co
 
 * Got a feedbacks or a new feature idea? Open an issue on this repo.
 
-* Got stack with installation? Write us on Gitter channel.  
+* Got stack with installation? Write us on [Gitter channel](https://badges.gitter.im/OpenTechSchool/www.opentechschool.org.svg)](https://gitter.im/OpenTechSchool/www.opentechschool.org?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge).  
 
-* For any other issues, you can always contact us through our forum or our gitter channel.
+* For any other issues, you can always contact us through our [forum](http://discourse.opentechschool.org/) or our gitter channel.
 
