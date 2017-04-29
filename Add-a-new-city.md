@@ -66,3 +66,37 @@ If you want to add a new city to the site, follow these steps:
     reasons.  (While we are confident that opentechschool.org accounts won't
     receive large amounts of spam, we can't guarantee that for third-party
     accounts and thus wouldn't want to publish them unmasked on the Web.)
+
+### Optional metadata
+
+All the following values can go into the preamble as well:
+
+* `tagline` is a catchy, single line in the top banner of the page describing
+   your chapter/city in a playful way.
+* `twitter` is your chapter's Twitter account.
+* `meetup` is the group name on Meetup and would result in links to
+  `http://meetup.com/$meetup`.  It defaults to `opentechschool-$city`.
+* `does` is the list of projects present in your chapter.  It defaults to
+  `[workshops]`.
+* `mailing_list` is the mailing list potential coaches can write to.  It is
+  used in the call-to-action at the bottom of the members list and adds a neat
+  *Subscribe* button.
+
+### Redirect stub
+
+If you don't have too much to say about your city yet and just want to redirect
+to your Meetup page, do the following:
+
+* Create a HTML(!) file in the `cities` directory (eg. `berlin.html`.)
+  Redirects to *not* work with files ending in `.md`.
+* Add a preamble:
+
+  <pre>
+  &#45;&#45;&#45;
+  title: My City
+  location: City, Country
+  redirect_to: "http://meetup.com/opentechschool-city"
+  &#45;&#45;&#45;
+  </pre>
+
+  (See above for a description of the values.)
