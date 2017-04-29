@@ -5,7 +5,10 @@ Please, review our [code of condaction](http://www.opentechschool.org/code-of-co
 
 * Got a feedbacks or a new feature idea? Open an issue on this repo.
 
-* Got stack with installation? Write us on [Gitter channel](https://badges.gitter.im/OpenTechSchool/www.opentechschool.org.svg)](https://gitter.im/OpenTechSchool/www.opentechschool.org?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge).  
+* Got stack with installation? Write us on [Gitter channel](https://gitter.im/OpenTechSchool/www.opentechschool.org?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge).  
 
 * For any other issues, you can always contact us through our [forum](http://discourse.opentechschool.org/) or our gitter channel.
+
+Also, feel free to edit this wiki if you think is something everybody could benefit from.<br/> 
+i.e. bug solution, set up solved issues, missing how to section, ..
 
