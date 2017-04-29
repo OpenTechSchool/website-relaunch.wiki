@@ -7,7 +7,7 @@ Please keep in mind that those tags are just a way to help you to figured out wh
 
 If any of the open issues are of your taste, you can always propose something to work on.<br/>
 Open an issue where you explain what you would like to work and how are you thiking to implement it.<br/>
-Please tag @designbygio on it.
+Please tag `@gsambrotta` on it.
 
 # Clone, Pull and Push
 You don't have to create a fork if you don't want to, but is very imporant you create your own branch.
@@ -38,7 +38,7 @@ Create a PR to master branch, write a meaningful title.
 In the PR description add a link to your issue, a description of what you have done and if you have addictional materials (screenshots, links, ..) that can help rewiers to understand better what you have work on, be sure to include them as well.
 Feel free to tag someone for the review, if you have someone in mind.
 
-If nobody reviews your PR after 3 days, tag @designbygio in the comments.
+If nobody reviews your PR after 3 days, tag `@gsambrotta` in the comments.
 
 # Merge into master
 Your PR will be rewied by someone from the community. <br/>
